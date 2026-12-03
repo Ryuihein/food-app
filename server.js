@@ -3,7 +3,11 @@ const app = express();
 app.use(express.json());
 
 const restaurants = [
+<<<<<<< HEAD
   { id: 1, name: "Spice___", city: "Bengaluru" },
+=======
+  { id: 1, name: "Spice Route", city: "Bengaluru" },
+>>>>>>> 75213d1 (added files)
   { id: 2, name: "Pizza Corner", city: "Mysuru" }
 ];
 
