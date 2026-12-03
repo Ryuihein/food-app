@@ -3,7 +3,7 @@ const app = express();
 app.use(express.json());
 
 const restaurants = [
-  { id: 1, name: "Spice Route", city: "Bengaluru" },
+  { id: 1, name: "Spice___", city: "Bengaluru" },
   { id: 2, name: "Pizza Corner", city: "Mysuru" }
 ];
 
